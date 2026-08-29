@@ -99,6 +99,14 @@ Thesis: *Predictable CNN Inference and Real-Time Scheduling on Multicore Platfor
 C. Daini, M. L. Delle Monache, P. Goatin, A. Ferrara
 *IEEE Transactions on Intelligent Transportation Systems*, 26(2): 1573–1582, 2025
 
+**Executing Real-Time CNN Applications on Embedded Systems with Scratchpad Memory**
+C. Daini, G. Lipari, H. E. Zahaf
+*Submitted to Journal of Systems Architecture*
+
+**Optimizing CNN Inference on Multicore Scratchpad Architectures**
+C. Daini, G. Lipari, H. E. Zahaf, P.-E. Hladik
+*Conference paper*, May 2025
+
 **[Work In Progress: A New Task Model for Real-Time DNNs Over GPU](https://ieeexplore.ieee.org/document/10155716)**
 M. Dridi, Y. Abdeddaïm, C. Daini
 *IEEE Real-Time and Embedded Technology and Applications Symposium (RTAS)*, 337–340, 2023
@@ -112,8 +120,8 @@ C. Daini, P. Goatin, M. L. Delle Monache, A. Ferrara
 *European Control Conference (ECC)*, 371–376, 2022
 [[IEEE Xplore]](https://ieeexplore.ieee.org/document/9838305)
 
-**PhD Thesis — *Predictable CNN Inference and Real-Time Scheduling on Multicore Platforms***
-Inria, 2025 · `TODO: add theses.hal.science link`
+**[PhD Thesis — Predictable CNN Inference and Real-Time Scheduling on Multicore Platforms](https://theses.hal.science/tel-05536127/)**
+Inria, 2025
 
 ---
 
