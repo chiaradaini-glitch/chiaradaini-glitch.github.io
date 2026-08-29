@@ -1,3 +1,5 @@
+<img src="photo.jpg" alt="Chiara Daini" width="160" height="160" style="border-radius: 50%; float: right; margin: 0 0 1rem 1.5rem; object-fit: cover; object-position: center 15%;">
+
 # Chiara Daini
 
 #### Senior Embedded Systems Engineer | PhD in Computer Science
@@ -11,12 +13,23 @@ Paris, France
 
 ---
 
-## Profile
+## About Me
 
-Senior embedded systems engineer with a PhD in real-time embedded AI and 5+ years of
-prior industry experience. Currently working on avionics and embedded systems for drone
-platforms at HyLight, focused on computer vision and PX4 development. Strong background
-in optimization, CNN inference, real-time scheduling, and C++/Python development.
+<!-- TODO: replace this first sentence with your own take on what draws you to
+     embedded/real-time systems — the puzzle of hardware and software meeting
+     under hard constraints, building things that fly, whatever's true for you. -->
+I'm drawn to the kind of engineering where the deadline isn't a metaphor — where
+milliseconds matter and the software has to respect the physics of the hardware
+it's running on. That's what's kept me moving between real-time scheduling
+theory during my PhD and hands-on avionics work on drone and airship platforms
+today.
+
+Outside of work, I like to slow down with things that reward patience: baking
+is my long-form hobby of choice, and I've also gotten quietly into personal
+finance and ETF investing, mostly because I enjoy understanding systems —
+whether that system is a scheduler or a portfolio.
+
+I speak Italian, French, and English, and I'm based in Paris.
 
 ---
 
